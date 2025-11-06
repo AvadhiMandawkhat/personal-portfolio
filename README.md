@@ -7,7 +7,7 @@ A personal portfolio website built with HTML to showcase my skills in web develo
 - Contact Information
 
 ## Live Preview
-[GitHub Pages Link](https://avadhimandawkhat.github.io/personal-portfolio)
+[GitHub Pages Link](https://avadhimandawkhat.github.io/personal-portfolio/)
 
 ## Author
 avadhimandawkhat029@gmail.com  
