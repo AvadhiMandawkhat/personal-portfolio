@@ -10,5 +10,5 @@ A personal portfolio website built with HTML to showcase my skills in web develo
 [GitHub Pages Link](https://avadhimandawkhat.github.io/personal-portfolio)
 
 ## Author
-your.name@example.com  
+avadhimandawkhat029@gmail.com  
 [LinkedIn](https://linkedin.com/in/avadhi-mandawkhat) | [GitHub](https://github.com/avadhimandawkhat)
